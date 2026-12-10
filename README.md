@@ -101,6 +101,10 @@ prompt-architect-meta-prompt/
 ├── README.md                         # Core philosophy, architecture diagram & quick start
 ├── RESEARCH_EVIDENCE.md              # 2025–2026 empirical papers & lab guidance mapping
 ├── LICENSE                           # MIT License
+├── assets/
+│   └── social-preview.png            # 1280×640 (2:1) GitHub Social Preview & X/Twitter Card
+├── scripts/
+│   └── generate_social_preview.py    # Reproducible 2x-supersampled card generator
 └── examples/
     └── planner_io_examples.md        # End-to-end Planner → Worker prompt examples
 ```
